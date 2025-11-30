@@ -1,0 +1,16 @@
+# Môi trường ảo Python
+venv/
+*.pyc
+__pycache__/
+
+# Các file dữ liệu lớn/thô (Không nên đẩy lên Git)
+*.csv
+/data/
+
+# Các file mô hình đã compile (Có thể rất lớn, nhưng ta sẽ giữ lại .pkl và .pth nhỏ)
+*.h5
+*.pth
+saved_model/
+git remote add origin https://github.com/yourusername/Credit-Card-Fraud-Demo.git
+# Files của demo
+*.pkl 

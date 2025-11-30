@@ -1,0 +1,16 @@
+# Thư viện xử lý dữ liệu cơ bản (Data Processing & Visualization)
+pandas
+numpy
+matplotlib
+seaborn
+
+# Thư viện Học máy và Cân bằng Dữ liệu
+scikit-learn
+imbalanced-learn # Cần thiết cho kỹ thuật SMOTE
+
+# Framework Học sâu (PyTorch)
+torch
+
+# Thư viện triển khai ứng dụng Demo (Web App)
+streamlit
+joblib # Cần thiết để lưu và tải mô hình Scikit-learn (Random Forest)
